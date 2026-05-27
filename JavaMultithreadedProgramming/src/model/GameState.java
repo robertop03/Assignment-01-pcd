@@ -3,11 +3,15 @@ package model;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
+import java.util.HashMap;
+import java.util.Map;
 
 import java.util.concurrent.locks.Condition;
 import java.util.concurrent.locks.ReentrantLock;
 
 public class GameState {
+
+    private static final double COLLISION_CELL_SIZE = 40.0;
 
     private final ReentrantLock lock = new ReentrantLock(true);
     private final Condition botTurnReady = lock.newCondition();
@@ -208,8 +212,16 @@ public class GameState {
     }
 
     private void removeInactiveSmallBallsIfNeeded() {
-        boolean anySmallActive = balls.stream()
-                .anyMatch(b -> b.type() == BallType.SMALL && b.isActive());
+        balls.removeIf(b -> b.type() == BallType.SMALL && !b.isActive());
+
+        boolean anySmallActive = false;
+
+        for (Ball b : balls) {
+            if (b.type() == BallType.SMALL && b.isActive()) {
+                anySmallActive = true;
+                break;
+            }
+        }
 
         if (!anySmallActive && !gameOver) {
             gameOver = true;
@@ -231,21 +243,39 @@ public class GameState {
     }
 
     private void resolveBallCollisions() {
-        for (int i = 0; i < balls.size(); i++) {
-            Ball a = balls.get(i);
+        Map<Long, List<Ball>> grid = new HashMap<>();
 
-            if (!a.isActive()) {
-                continue;
+        for (Ball b : balls) {
+            if (b.isActive()) {
+                int cellX = cellIndex(b.position().x);
+                int cellY = cellIndex(b.position().y);
+                long key = cellKey(cellX, cellY);
+
+                grid.computeIfAbsent(key, ignored -> new ArrayList<>()).add(b);
             }
+        }
 
-            for (int j = i + 1; j < balls.size(); j++) {
-                Ball b = balls.get(j);
+        for (Map.Entry<Long, List<Ball>> entry : grid.entrySet()) {
+            long key = entry.getKey();
+            int cellX = keyToCellX(key);
+            int cellY = keyToCellY(key);
+            List<Ball> currentCell = entry.getValue();
 
-                if (!b.isActive()) {
-                    continue;
+            resolveCollisionsInsideCell(currentCell);
+
+            for (int dx = -1; dx <= 1; dx++) {
+                for (int dy = -1; dy <= 1; dy++) {
+                    // Verifichiamo che la cella adiacente sia valida (non la corrente e non già processata)
+                    boolean isCurrentCell = (dx == 0 && dy == 0);
+                    boolean isAlreadyProcessed = (dx < 0 || (dx == 0 && dy < 0));
+
+                    if (!isCurrentCell && !isAlreadyProcessed) {
+                        List<Ball> nearCell = grid.get(cellKey(cellX + dx, cellY + dy));
+                        if (nearCell != null) {
+                            resolveCollisionsBetweenCells(currentCell, nearCell);
+                        }
+                    }
                 }
-
-                resolveCollision(a, b);
             }
         }
     }
@@ -317,6 +347,41 @@ public class GameState {
 
         vb.x += invMassB * impulseX;
         vb.y += invMassB * impulseY;
+    }
+
+    private void resolveCollisionsInsideCell(List<Ball> cell) {
+        for (int i = 0; i < cell.size(); i++) {
+            Ball a = cell.get(i);
+
+            for (int j = i + 1; j < cell.size(); j++) {
+                Ball b = cell.get(j);
+                resolveCollision(a, b);
+            }
+        }
+    }
+
+    private void resolveCollisionsBetweenCells(List<Ball> firstCell, List<Ball> secondCell) {
+        for (Ball a : firstCell) {
+            for (Ball b : secondCell) {
+                resolveCollision(a, b);
+            }
+        }
+    }
+
+    private int cellIndex(double coordinate) {
+        return (int) Math.floor(coordinate / COLLISION_CELL_SIZE);
+    }
+
+    private long cellKey(int cellX, int cellY) {
+        return (((long) cellX) << 32) ^ (cellY & 0xffffffffL);
+    }
+
+    private int keyToCellX(long key) {
+        return (int) (key >> 32);
+    }
+
+    private int keyToCellY(long key) {
+        return (int) key;
     }
 
     private void updateLastTouchedBy(Ball a, Ball b) {
@@ -396,17 +461,27 @@ public class GameState {
 
     public GameSnapshot snapshot() {
         lock.lock();
-        try{
-            List<Ball> copy = balls.stream()
-                .filter(Ball::isActive)
-                .map(Ball::copy)
-                .toList();
+        try {
+            List<Ball> copy = new ArrayList<>(balls.size());
 
-            return new GameSnapshot(copy, humanScore, botScore, gameOver, winner, currentTurn, shotInProgress);
-        }finally{
+            for (Ball b : balls) {
+                if (b.isActive()) {
+                    copy.add(b.copy());
+                }
+            }
+
+            return new GameSnapshot(
+                    copy,
+                    humanScore,
+                    botScore,
+                    gameOver,
+                    winner,
+                    currentTurn,
+                    shotInProgress
+            );
+        } finally {
             lock.unlock();
         }
-        
     }
 
     public boolean awaitBotTurnReady() throws InterruptedException {
