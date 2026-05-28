@@ -73,15 +73,15 @@ public class PhysicsWorker extends Thread {
     public void run() {
         while (running) {
             try {
-                // --- FASE 1: aspetta il via dal Master ---
+                // FASE 1: aspetta il via dal Master
                 startBarrier.await();
 
                 if (!running) break;
 
-                // --- FASE 2: esegui il task sulla slice ---
+                // FASE 2: esegui il task sulla slice
                 executeTask();
 
-                // --- FASE 3: segnala al Master che ho finito ---
+                // FASE 3: segnala al Master che ho finito
                 endBarrier.await();
 
             } catch (InterruptedException e) {
@@ -92,7 +92,7 @@ public class PhysicsWorker extends Thread {
     }
 
     private void executeTask() {
-        List<Ball> snapshot = balls;   // copia locale del riferimento (volatile read una volta)
+        List<Ball> snapshot = balls;   // copia locale del riferimento
         int from = fromIndex;
         int to = Math.min(toIndex, snapshot.size());  // bounds-safe se le palline cambiano numero
 

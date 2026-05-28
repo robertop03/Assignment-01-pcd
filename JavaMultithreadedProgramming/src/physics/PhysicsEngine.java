@@ -11,12 +11,12 @@ import java.util.List;
  *
  * Architettura thread (versione 1 — monitor custom, no Executor):
  *
- *   1 thread  → PhysicsEngine (questo, il Master / game loop)
- *   1 thread  → BotController (asincrono, già esistente)
- *   1 thread  → EDT Swing (rendering, già gestito da Swing)
- *   N thread  → PhysicsWorker (N = numero di core logici)
+ *   1 thread  -> PhysicsEngine (questo, il Master / game loop)
+ *   1 thread  -> BotController (asincrono, già esistente)
+ *   1 thread  -> EDT Swing (rendering, già gestito da Swing)
+ *   N thread  -> PhysicsWorker (N = numero di core logici)
  *   ─────────────────────────────────────────────────────
- *   Totale    → 3 + N thread
+ *   Totale    -> 3 + N thread
  *
  * Protocollo di sincronizzazione per ogni frame:
  *
@@ -42,7 +42,6 @@ public class PhysicsEngine extends Thread {
     private final int nWorkers;
     private final PhysicsWorker[] workers;
 
-    // +1 perché il Master stesso partecipa alle barriere
     private final CyclicBarrier startBarrier;
     private final CyclicBarrier endBarrier;
 
@@ -99,9 +98,9 @@ public class PhysicsEngine extends Thread {
      *
      * Il Master:
      *  1. Distribuisce la slice a ogni worker
-     *  2. Entra in startBarrier → tutti partono insieme
+     *  2. Entra in startBarrier -> tutti partono insieme
      *  3. Non fa nulla durante la fase worker (è bloccato in endBarrier)
-     *  4. Esce da endBarrier → tutti i worker hanno finito
+     *  4. Esce da endBarrier -> tutti i worker hanno finito
      *
      * @param balls   lista corrente di palline (può cambiare taglia tra frame)
      * @param dt      delta time
@@ -121,7 +120,7 @@ public class PhysicsEngine extends Thread {
             workers[i].configure(balls, from, to, dt, friction, task);
         }
 
-        // Via! Master entra in startBarrier → sblocca i worker
+        // Master entra in startBarrier -> sblocca i worker
         startBarrier.await();
 
         // Master aspetta che tutti i worker abbiano finito
