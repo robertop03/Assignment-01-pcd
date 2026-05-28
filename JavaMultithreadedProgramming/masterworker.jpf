@@ -1,0 +1,8 @@
+target = MasterWorkerTest
+classpath = out
+sourcepath = src
+
+listener = gov.nasa.jpf.listener.DeadlockAnalyzer,gov.nasa.jpf.listener.PreciseRaceDetector
+
+# abilita le assert
+vm.enable_assert = true

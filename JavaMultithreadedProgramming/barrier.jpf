@@ -1,0 +1,9 @@
+target = MasterWorkerTest
+classpath = out
+sourcepath = src
+
+listener = gov.nasa.jpf.listener.DeadlockAnalyzer,gov.nasa.jpf.listener.PreciseRaceDetector
+
+vm.enable_assert = true
+
+search.depth_limit = 200
