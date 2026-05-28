@@ -1,4 +1,4 @@
-target = MasterWorkerTest
+target = BarrierTest
 classpath = out
 sourcepath = src
 
