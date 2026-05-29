@@ -1,0 +1,8 @@
+target = JPFRaceTest
+classpath = out
+sourcepath = src
+
+listener = gov.nasa.jpf.listener.PreciseRaceDetector
+
+# Campi da monitorare (package.Classe.campo)
+race.fields = model.Vec2.x, model.Vec2.y, model.Ball.active

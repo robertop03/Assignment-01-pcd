@@ -49,5 +49,6 @@ public class BotController implements Runnable {
 
     public void shutdown() {
         running = false;
+        gameState.cancelWaiters();
     }
 }

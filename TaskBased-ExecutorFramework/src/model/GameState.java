@@ -21,9 +21,13 @@ public class GameState {
     private final ReentrantLock lock = new ReentrantLock(true);
     private final Condition botTurnReady = lock.newCondition();
 
+    // lista usata SOLO dal physics engine, mai toccata dalla view
     private final List<Ball> balls;
     private final Ball humanBall;
     private final Ball botBall;
+
+    // lista usata SOLO dalla view, aggiornata a fine ogni step
+    private List<Ball> renderedBalls;
 
     private int humanScore;
     private int botScore;
@@ -44,27 +48,26 @@ public class GameState {
         this.balls = factory.createBalls(smallBallsNumber);
 
         this.humanBall = balls.get(0);
-        this.botBall = balls.get(1);
+        this.botBall   = balls.get(1);
 
         this.humanScore = 0;
-        this.botScore = 0;
-        this.gameOver = false;
-        this.winner = "";
-        this.currentTurn = Player.HUMAN;
+        this.botScore   = 0;
+        this.gameOver   = false;
+        this.winner     = "";
+        this.currentTurn    = Player.HUMAN;
         this.shotInProgress = false;
 
+        // inizializza renderedBalls con una copia dello stato iniziale
+        this.renderedBalls = copyActiveBalls(balls);
+
         this.collisionResolver = new CollisionResolver(width, height);
-        this.gameLogic = new GameLogic(width);
+        this.gameLogic         = new GameLogic(width);
     }
 
     public void impulseHuman(double dx, double dy) {
         lock.lock();
-
         try {
-            if (gameOver || currentTurn != Player.HUMAN || shotInProgress || !humanBall.isActive()) {
-                return;
-            }
-
+            if (gameOver || currentTurn != Player.HUMAN || shotInProgress || !humanBall.isActive()) return;
             humanBall.addVelocity(new Vec2(dx, dy));
             shotInProgress = true;
         } finally {
@@ -74,12 +77,8 @@ public class GameState {
 
     public void impulseBot(double dx, double dy) {
         lock.lock();
-
         try {
-            if (gameOver || currentTurn != Player.BOT || shotInProgress || !botBall.isActive()) {
-                return;
-            }
-
+            if (gameOver || currentTurn != Player.BOT || shotInProgress || !botBall.isActive()) return;
             botBall.addVelocity(new Vec2(dx, dy));
             shotInProgress = true;
         } finally {
@@ -89,7 +88,6 @@ public class GameState {
 
     public boolean isHumanTurnReady() {
         lock.lock();
-
         try {
             return !gameOver && currentTurn == Player.HUMAN && !shotInProgress;
         } finally {
@@ -99,87 +97,85 @@ public class GameState {
 
     public boolean awaitBotTurnReady() throws InterruptedException {
         lock.lockInterruptibly();
-
         try {
             while (!gameOver && !(currentTurn == Player.BOT && !shotInProgress)) {
                 botTurnReady.await();
             }
-
             return !gameOver;
         } finally {
             lock.unlock();
         }
     }
 
-
-    /*
-     * Metodo usato dalla versione 2.
-     * Le fasi parallelizzabili sono eseguite tramite ExecutorService.
-     */
-    public void taskBasedStep(double dt, PhysicsScheduler scheduler) throws InterruptedException {
-        if (gameOver) {
-            return;
-        }
-
-        scheduler.runParallelPhase(balls, dt, friction, PhysicsTask.UPDATE_POSITION);
-
-        collisionResolver.handleBorderCollisions(balls);
-
-        collisionResolver.resolveBallCollisions(balls);
-
-        scheduler.runParallelPhase(balls, dt, friction, PhysicsTask.APPLY_FRICTION);
-
-        updateGameLogicAfterPhysicsStep();
-    }
-
-    private void updateGameLogicAfterPhysicsStep() {
+    public void cancelWaiters() {
         lock.lock();
-
         try {
-            GameLogic.HoleCheckResult result = gameLogic.checkHoles(balls);
-
-            humanScore += result.humanScoreDelta();
-            botScore += result.botScoreDelta();
-
-            if (result.gameOver()) {
-                gameOver = true;
-                winner = result.winner();
-            }
-
-            if (!gameOver) {
-                String endWinner = gameLogic.checkEndCondition(balls, humanScore, botScore);
-
-                if (endWinner != null) {
-                    gameOver = true;
-                    winner = endWinner;
-                }
-            }
-
-            if (gameOver) {
-                botTurnReady.signalAll();
-            }
-
-            if (shotInProgress && gameLogic.allBallsStopped(balls) && !gameOver) {
-                changeTurn();
-            }
+            gameOver = true;
+            botTurnReady.signalAll();
         } finally {
             lock.unlock();
         }
     }
 
+    public void taskBasedStep(double dt, PhysicsScheduler scheduler) throws InterruptedException {
+        // controlla gameOver con il lock, poi lo rilascia subito
+        lock.lock();
+        try {
+            if (gameOver) return;
+        } finally {
+            lock.unlock();
+        }
+
+        // fase fisica: senza lock, balls è toccata SOLO da questo thread
+        scheduler.runParallelPhase(balls, dt, friction, PhysicsTask.UPDATE_POSITION);
+        collisionResolver.handleBorderCollisions(balls);
+        collisionResolver.resolveBallCollisions(balls);
+        scheduler.runParallelPhase(balls, dt, friction, PhysicsTask.APPLY_FRICTION);
+
+        // aggiorna stato di gioco e renderedBalls dentro il lock
+        lock.lock();
+        try {
+            updateGameLogicAfterPhysicsStep();
+            renderedBalls = copyActiveBalls(balls); // aggiorna il buffer per la view
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    private void updateGameLogicAfterPhysicsStep() {
+        // chiamato sempre dentro il lock
+        GameLogic.HoleCheckResult result = gameLogic.checkHoles(balls);
+        humanScore += result.humanScoreDelta();
+        botScore   += result.botScoreDelta();
+
+        if (result.gameOver()) {
+            gameOver = true;
+            winner   = result.winner();
+        }
+
+        if (!gameOver) {
+            String endWinner = gameLogic.checkEndCondition(balls, humanScore, botScore);
+            if (endWinner != null) {
+                gameOver = true;
+                winner   = endWinner;
+            }
+        }
+
+        if (gameOver) {
+            botTurnReady.signalAll();
+        }
+
+        if (shotInProgress && gameLogic.allBallsStopped(balls) && !gameOver) {
+            changeTurn();
+        }
+    }
+
     public GameSnapshot snapshot() {
         lock.lock();
-
         try {
-            List<Ball> copy = new java.util.ArrayList<>(balls.size());
-
-            for (Ball ball : balls) {
-                if (ball.isActive()) {
-                    copy.add(ball.copy());
-                }
-            }
-
-            return new GameSnapshot(copy, humanScore, botScore, gameOver, winner, currentTurn, shotInProgress);
+            // legge renderedBalls, mai toccata dalla fisica
+            return new GameSnapshot(renderedBalls, humanScore, botScore,
+                                    gameOver, winner, currentTurn, shotInProgress);
         } finally {
             lock.unlock();
         }
@@ -187,7 +183,6 @@ public class GameState {
 
     private void changeTurn() {
         shotInProgress = false;
-
         if (currentTurn == Player.HUMAN) {
             currentTurn = Player.BOT;
             botTurnReady.signalAll();
@@ -195,4 +190,17 @@ public class GameState {
             currentTurn = Player.HUMAN;
         }
     }
+
+    // helper: crea una nuova lista con copie delle ball attive
+    private List<Ball> copyActiveBalls(List<Ball> source) {
+        List<Ball> copy = new java.util.ArrayList<>(source.size());
+        for (Ball b : source) {
+            if (b.isActive()) {
+                copy.add(b.copy());
+            }
+        }
+        return copy;
+    }
+
+    
 }

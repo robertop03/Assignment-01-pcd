@@ -32,7 +32,7 @@ public class TaskBasedPhysicsEngine implements Runnable, PhysicsScheduler {
     private volatile boolean running;
 
     public TaskBasedPhysicsEngine(GameState gameState) {
-        this(gameState, Runtime.getRuntime().availableProcessors());
+        this(gameState, Runtime.getRuntime().availableProcessors() + 1);
     }
 
     public TaskBasedPhysicsEngine(GameState gameState, int nWorkers) {

@@ -38,9 +38,11 @@ public class GameLogic {
 
             if (inLeft || inRight) {
                 if (b.type() == BallType.HUMAN) {
+                    b.deactivate();
                     gameOver = true;
                     winner   = "Bot";
                 } else if (b.type() == BallType.BOT) {
+                    b.deactivate();
                     gameOver = true;
                     winner   = "Human";
                 } else {
