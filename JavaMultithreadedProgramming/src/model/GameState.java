@@ -5,7 +5,7 @@ import physics.PhysicsEngine;
 import physics.PhysicsWorker;
 
 import java.util.List;
-
+import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.concurrent.locks.Condition;
 import java.util.concurrent.locks.ReentrantLock;
 
@@ -40,6 +40,10 @@ public class GameState {
     private final CollisionResolver collisionResolver;
     private final GameLogic gameLogic;
 
+    private final ConcurrentLinkedQueue<Vec2> pendingHumanImpulses = new ConcurrentLinkedQueue<>();
+    private final ConcurrentLinkedQueue<Vec2> pendingBotImpulses = new ConcurrentLinkedQueue<>();
+
+
     public GameState(int width, int height, int smallBallsNumber) {
 
         BallFactory factory = new BallFactory(width, height);
@@ -65,7 +69,7 @@ public class GameState {
         lock.lock();
         try {
             if (gameOver || currentTurn != Player.HUMAN || shotInProgress || !humanBall.isActive()) return;
-            humanBall.addVelocity(new Vec2(dx, dy));
+            pendingHumanImpulses.add(new Vec2(dx, dy));
             shotInProgress = true;
         } finally {
             lock.unlock();
@@ -76,7 +80,7 @@ public class GameState {
         lock.lock();
         try {
             if (gameOver || currentTurn != Player.BOT || shotInProgress || !botBall.isActive()) return;
-            botBall.addVelocity(new Vec2(dx, dy));
+            pendingBotImpulses.add(new Vec2(dx, dy));
             shotInProgress = true;
         } finally {
             lock.unlock();
@@ -124,6 +128,11 @@ public class GameState {
         // FASE 5 — logica di gioco (con lock, BotController può intervenire)
         lock.lock();
         try {
+            // Applica impulsi pendenti: workers sono fermi, nessun data race
+            Vec2 imp;
+            while ((imp = pendingHumanImpulses.poll()) != null) humanBall.addVelocity(imp);
+            while ((imp = pendingBotImpulses.poll()) != null)   botBall.addVelocity(imp);
+
             GameLogic.HoleCheckResult result = gameLogic.checkHoles(balls);
             humanScore += result.humanScoreDelta();
             botScore   += result.botScoreDelta();

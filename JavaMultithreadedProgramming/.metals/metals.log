@@ -8251,3 +8251,261 @@ WARNING: Unmatched cancel notification for request id 198
 2026.05.28 21:08:49 INFO  Memory monitor stopped
 2026.05.28 21:08:49 INFO  shutting down Metals
 2026.05.28 21:08:51 INFO  Exiting server
+2026.06.05 14:54:51 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming' for client Visual Studio Code 1.123.0.
+2026.06.05 14:54:52 INFO  time: initialize in 0.17s
+2026.06.05 14:54:51 INFO  Memory monitor started
+2026.06.05 14:55:03 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.05 14:55:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 14:55:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.06.05 14:55:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+Jun 05, 2026 2:55:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.06.05 14:55:12 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 14:55:13 WARN  no build tool detected in workspace 'C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.05 14:55:13 WARN  Build server is not auto-connectable.
+Jun 05, 2026 2:55:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+Jun 05, 2026 2:55:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+Jun 05, 2026 2:55:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.06.05 14:55:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Player.java. Using fallback presentation compiler.
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Player.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Ball.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\controller\HumanController.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallType.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameLogic.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\controller\BotController.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java
+2026.06.05 14:55:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Player.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+Jun 05, 2026 2:55:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+Jun 05, 2026 2:55:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+2026.06.05 14:55:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Vec2.java
+2026.06.05 14:55:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Vec2.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+2026.06.05 14:55:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Vec2.java. Using fallback presentation compiler.
+2026.06.05 14:55:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Vec2.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+2026.06.05 14:55:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Vec2.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+Jun 05, 2026 2:55:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19
+Jun 05, 2026 2:55:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16
+2026.06.05 14:55:17 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\SpatialGrid.java
+2026.06.05 14:55:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\SpatialGrid.java. Using fallback presentation compiler.
+2026.06.05 14:55:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\SpatialGrid.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+2026.06.05 14:55:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\SpatialGrid.java. Using fallback presentation compiler.
+2026.06.05 14:55:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\SpatialGrid.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 26
+Jun 05, 2026 2:55:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 27
+Jun 05, 2026 2:55:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+Jun 05, 2026 2:55:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+Jun 05, 2026 2:55:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.06.05 14:55:18 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java
+2026.06.05 14:55:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:55:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:55:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:55:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 34
+Jun 05, 2026 2:55:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 36
+Jun 05, 2026 2:55:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+Jun 05, 2026 2:55:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 35
+Jun 05, 2026 2:55:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 32
+2026.06.05 14:55:21 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java
+2026.06.05 14:55:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 38
+2026.06.05 14:55:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 41
+2026.06.05 14:55:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 42
+2026.06.05 14:55:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:55:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 53
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 54
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 55
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 56
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 43
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 48
+Jun 05, 2026 2:55:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 39
+2026.06.05 14:55:29 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java
+2026.06.05 14:55:29 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+2026.06.05 14:55:29 INFO  time: code lens generation in 7.04s
+2026.06.05 14:55:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+2026.06.05 14:55:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+2026.06.05 14:55:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 60
+Jun 05, 2026 2:55:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 62
+Jun 05, 2026 2:55:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 61
+2026.06.05 14:55:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+2026.06.05 14:55:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 66
+2026.06.05 14:55:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+2026.06.05 14:55:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 63
+Jun 05, 2026 2:55:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 67
+Jun 05, 2026 2:55:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 58
+2026.06.05 14:55:33 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 14:55:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:35 INFO  time: code lens generation in 16s
+2026.06.05 14:55:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 85
+2026.06.05 14:55:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 87
+2026.06.05 14:55:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 89
+2026.06.05 14:55:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 90
+2026.06.05 14:55:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:55:39 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 14:55:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 14:55:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 94
+2026.06.05 14:55:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 14:55:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 97
+2026.06.05 14:55:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 14:55:42 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+2026.06.05 14:55:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 14:55:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 14:55:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 14:55:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 107
+2026.06.05 14:55:44 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java
+2026.06.05 14:55:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 14:55:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 114
+2026.06.05 14:55:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 14:55:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 14:55:45 INFO  time: code lens generation in 31s
+Jun 05, 2026 2:55:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 118
+2026.06.05 14:55:47 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java
+2026.06.05 14:55:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 14:55:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 123
+2026.06.05 14:55:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 127
+2026.06.05 14:55:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+Jun 05, 2026 2:55:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 126
+2026.06.05 14:55:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:55:57 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java
+2026.06.05 14:55:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:56:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+Jun 05, 2026 2:56:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 140
+2026.06.05 14:56:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:56:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:56:06 INFO  time: code lens generation in 5.14s
+2026.06.05 14:56:12 INFO  time: code lens generation in 23s
+2026.06.05 14:56:12 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\CollisionResolver.java. Using fallback presentation compiler.
+2026.06.05 14:56:17 INFO  time: code lens generation in 32s
+2026.06.05 14:56:20 INFO  time: code lens generation in 37s
+2026.06.05 14:56:21 INFO  time: code lens generation in 40s
+2026.06.05 14:56:22 INFO  time: code lens generation in 48s
+2026.06.05 14:56:22 INFO  time: code lens generation in 46s
+2026.06.05 14:56:25 INFO  time: code lens generation in 53s
+2026.06.05 14:57:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\controller\BotController.java. Using fallback presentation compiler.
+2026.06.05 14:57:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\controller\HumanController.java. Using fallback presentation compiler.
+2026.06.05 14:57:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Ball.java. Using fallback presentation compiler.
+2026.06.05 14:57:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallType.java. Using fallback presentation compiler.
+2026.06.05 14:57:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 14:57:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameLogic.java. Using fallback presentation compiler.
+2026.06.05 14:57:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java. Using fallback presentation compiler.
+2026.06.05 14:57:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 14:57:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Player.java. Using fallback presentation compiler.
+2026.06.05 14:57:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\Vec2.java. Using fallback presentation compiler.
+2026.06.05 14:57:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\SpatialGrid.java. Using fallback presentation compiler.
+2026.06.05 14:58:02 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsEngine.java. Using fallback presentation compiler.
+2026.06.05 14:58:13 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\physics\PhysicsWorker.java. Using fallback presentation compiler.
+2026.06.05 14:58:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 14:58:26 INFO  Shutting down server
+2026.06.05 14:58:26 INFO  Memory monitor stopped
+2026.06.05 14:58:26 INFO  shutting down Metals
+2026.06.05 14:58:26 INFO  Exiting server
+2026.06.05 15:14:35 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming' for client Visual Studio Code 1.123.0.
+2026.06.05 15:14:37 INFO  time: initialize in 1.09s
+2026.06.05 15:14:37 INFO  Memory monitor started
+2026.06.05 15:14:42 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.05 15:14:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 3:14:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+Jun 05, 2026 3:14:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+2026.06.05 15:14:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
