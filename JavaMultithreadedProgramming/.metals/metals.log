@@ -8509,3 +8509,976 @@ WARNING: Unmatched cancel notification for request id 6
 Jun 05, 2026 3:14:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
 WARNING: Unmatched cancel notification for request id 7
 2026.06.05 15:14:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:50 WARN  no build tool detected in workspace 'C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.05 15:14:50 WARN  Build server is not auto-connectable.
+2026.06.05 15:14:50 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 15:14:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:14:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:15:02 INFO  time: code lens generation in 6.97s
+2026.06.05 15:15:02 INFO  time: code lens generation in 12s
+2026.06.05 15:23:12 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:12 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 3:23:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 36
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:38 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 15:23:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:52 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:52 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:54 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:23:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:24:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:24:00 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 15:24:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:24:02 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:28 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 15:25:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:28 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/model/GameState.java]
+2026.06.05 15:25:28 INFO  empty definition using pc, found symbol in pc: java/util/concurrent/ConcurrentLinkedQueue# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_15-25-28-863.md")
+2026.06.05 15:25:29 INFO  empty definition using pc, found symbol in pc: java/util/concurrent/ConcurrentLinkedQueue# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_15-25-28-863.md")
+2026.06.05 15:25:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:45 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 15:25:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:25:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:05 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:05 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:26:41 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 15:26:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 15:43:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:43:30 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java
+Jun 05, 2026 3:43:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 248
+2026.06.05 15:43:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+Jun 05, 2026 3:43:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 250
+2026.06.05 15:43:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:43:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:43:32 INFO  time: code lens generation in 1.28s
+2026.06.05 15:43:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+Jun 05, 2026 3:44:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 285
+2026.06.05 15:44:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:29 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:44:32 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java
+2026.06.05 15:44:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:45:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:45:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:45:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:45:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:45:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:46:00 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java
+2026.06.05 15:45:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+Jun 05, 2026 3:50:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 320
+2026.06.05 15:50:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+Jun 05, 2026 3:50:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 341
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:48 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java
+2026.06.05 15:50:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:50:50 INFO  time: code lens generation in 1.11s
+2026.06.05 15:51:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:51:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:51:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:51:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\BallFactory.java. Using fallback presentation compiler.
+2026.06.05 15:52:05 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 15:52:05 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:05 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:05 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:05 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 3:52:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 388
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 3:52:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 394
+Jun 05, 2026 3:52:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 391
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 3:52:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 395
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:25 INFO  time: code lens generation in 1.48s
+2026.06.05 15:52:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:35 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 15:52:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:38 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:38 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:39 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:40 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:41 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:44 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:45 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:47 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:47 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:48 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+Jun 05, 2026 3:52:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 543
+2026.06.05 15:52:50 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 3:52:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 545
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:50 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:50 WARN  Running javac-semanticdb failed for file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/sync/CyclicBarrier.java. Output:
+
+2026.06.05 15:52:50 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:51 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 15:52:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:58 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 15:52:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:52:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:54:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:55:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:55:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:55:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:55:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:56:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:57:13 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 3:57:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 710
+2026.06.05 15:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:59:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:59:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 15:59:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:01:12 INFO  Shutting down server
+2026.06.05 16:01:12 INFO  Memory monitor stopped
+2026.06.05 16:01:12 INFO  shutting down Metals
+2026.06.05 16:01:12 INFO  Exiting server
+2026.06.05 16:11:22 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming' for client Visual Studio Code 1.123.0.
+2026.06.05 16:11:22 INFO  time: initialize in 0.12s
+2026.06.05 16:11:22 INFO  Memory monitor started
+2026.06.05 16:11:27 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.05 16:11:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 4:11:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.06.05 16:11:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:31 WARN  no build tool detected in workspace 'C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.05 16:11:31 WARN  Build server is not auto-connectable.
+Jun 05, 2026 4:11:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+Jun 05, 2026 4:11:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+Jun 05, 2026 4:11:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.06.05 16:11:31 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 16:11:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:34 INFO  time: code lens generation in 2.83s
+2026.06.05 16:11:34 INFO  time: code lens generation in 2.84s
+2026.06.05 16:11:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:11:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:46:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:54:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 16:54:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:54:56 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 16:54:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:54:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:54:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 4:54:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.06.05 16:55:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:04 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 4:55:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 39
+Jun 05, 2026 4:55:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 40
+2026.06.05 16:55:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:11 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:55:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:05 INFO  empty definition using pc, found symbol in pc: _empty_/Player# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-05-27\r_empty-definition_16-25-11-054.md")
+2026.06.05 16:57:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 4:57:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 69
+2026.06.05 16:57:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 4:57:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 98
+2026.06.05 16:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 16:57:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:07:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:11:16 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:16:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:24:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:32 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+Jun 05, 2026 5:24:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 108
+2026.06.05 17:24:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 5:24:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 109
+2026.06.05 17:24:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 5:24:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 112
+2026.06.05 17:24:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+Jun 05, 2026 5:24:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 122
+2026.06.05 17:24:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:41 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:57 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:24:59 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:25:01 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java
+2026.06.05 17:25:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\sync\CyclicBarrier.java. Using fallback presentation compiler.
+2026.06.05 17:28:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:28:33 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+Jun 05, 2026 5:28:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 144
+2026.06.05 17:28:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 5:28:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 146
+2026.06.05 17:28:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:28:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:28:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:29:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:29:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 17:58:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 17:58:27 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+2026.06.05 17:58:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 5:58:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 168
+2026.06.05 17:58:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 17:58:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 5:58:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 173
+2026.06.05 17:58:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 17:58:28 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java
+2026.06.05 17:58:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+Jun 05, 2026 5:58:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 175
+2026.06.05 17:58:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 17:58:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 17:58:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 17:58:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:01:17 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java
+2026.06.05 18:01:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+Jun 05, 2026 6:01:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 188
+2026.06.05 18:01:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:01:19 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java
+2026.06.05 18:01:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+Jun 05, 2026 6:01:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 195
+2026.06.05 18:01:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+Jun 05, 2026 6:01:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 197
+2026.06.05 18:01:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:19 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+Jun 05, 2026 6:01:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 200
+2026.06.05 18:01:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:25 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+2026.06.05 18:01:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:01:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:01:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:40 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java
+2026.06.05 18:01:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:40 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:01:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:43 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 18:01:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:46 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:47 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:49 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:53 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:56 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:01:58 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:04 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:04 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:09 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:09 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:12 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:12 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:02:14 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+2026.06.05 18:02:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 6:02:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 309
+2026.06.05 18:02:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 6:02:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 317
+2026.06.05 18:02:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:22 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:32 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:02:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:04:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:04:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:04:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:23 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java
+2026.06.05 18:04:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+Jun 05, 2026 6:04:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 330
+Jun 05, 2026 6:04:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 333
+2026.06.05 18:04:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:34 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:04:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:05:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:06 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java
+2026.06.05 18:07:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 358
+2026.06.05 18:07:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:06 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 18:07:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 362
+2026.06.05 18:07:07 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:07 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:07 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:08 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+2026.06.05 18:07:07 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:09 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:15 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:23 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolFrame.java]
+2026.06.05 18:07:23 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolFrame.java]
+2026.06.05 18:07:23 INFO  empty definition using pc, found symbol in pc:  (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-23-413.md")
+2026.06.05 18:07:23 INFO  empty definition using pc, found symbol in pc: _empty_/PooolPanel#addKeyListener# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-23-418.md")
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:23 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolFrame.java]
+2026.06.05 18:07:23 INFO  empty definition using pc, found symbol in pc: _empty_/PooolPanel# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-24-063.md")
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:24 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 393
+2026.06.05 18:07:23 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:24 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:24 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolPanel.java]
+2026.06.05 18:07:24 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolPanel.java]
+2026.06.05 18:07:24 INFO  empty definition using pc, found symbol in pc: java/awt/Component#setFocusable(). (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-25-218.md")
+2026.06.05 18:07:24 INFO  empty definition using pc, found symbol in pc: javax/swing/JComponent#setBackground(). (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-25-202.md")
+2026.06.05 18:07:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 402
+2026.06.05 18:07:25 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:26 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:27 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:30 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:37 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java
+2026.06.05 18:07:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:07:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:07:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 424
+2026.06.05 18:07:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:07:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:07:38 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java
+2026.06.05 18:07:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:39 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 18:07:39 INFO  time: code lens generation in 1.3s
+2026.06.05 18:07:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:42 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 18:07:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 448
+2026.06.05 18:07:42 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:07:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:43 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+Jun 05, 2026 6:07:43 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 453
+2026.06.05 18:07:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 454
+2026.06.05 18:07:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:44 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:45 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolFrame.java]
+2026.06.05 18:07:45 INFO  empty definition using pc, found symbol in pc: _empty_/PooolPanel#repaint# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-45-595.md")
+2026.06.05 18:07:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:45 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:46 INFO  empty definition using pc, found symbol in pc: _empty_/PooolPanel#repaint# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-07-45-595.md")
+Jun 05, 2026 6:07:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "metals/didFocusTextDocument",
+  "params": [
+    "jdt://contents/java.desktop/java.awt/Component.java?%3DJavaMultithreadedProgramming_c0d886d9%2FC%3A%5C%2FProgram%20Files%5C%2FEclipse%20Adoptium%5C%2Fjdk-17.0.8.101-hotspot%5C%2Flib%5C%2Fjrt-fs.jar%60java.desktop%3D%2Fjavadoc_location%3D%2Fhttps%3A%5C%2F%5C%2Fdocs.oracle.com%5C%2Fen%5C%2Fjava%5C%2Fjavase%5C%2F17%5C%2Fdocs%5C%2Fapi%5C%2F%3D%2F%3Cjava.awt%28Component.class"
+  ]
+}
+java.nio.file.FileSystemNotFoundException: Provider "jdt" not installed
+	at java.base/java.nio.file.Path.of(Path.java:212)
+	at java.base/java.nio.file.Paths.get(Paths.java:98)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:787)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:784)
+	at scala.meta.internal.metals.WorkspaceLspService.didFocus(WorkspaceLspService.scala:808)
+	at scala.meta.metals.lsp.DelegatingScalaService.didFocus(DelegatingScalaService.scala:42)
+	at jdk.internal.reflect.GeneratedMethodAccessor11.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:225)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:192)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+2026.06.05 18:07:50 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:50 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java
+2026.06.05 18:07:50 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+Jun 05, 2026 6:07:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 469
+2026.06.05 18:07:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:07:52 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:10:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\BarrierTest.java. Using fallback presentation compiler.
+2026.06.05 18:10:06 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:10:37 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\Main.java. Using fallback presentation compiler.
+2026.06.05 18:10:38 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\MasterWorkerTest.java. Using fallback presentation compiler.
+2026.06.05 18:10:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:10:51 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:10:52 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:10:52 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:10:55 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolFrame.java. Using fallback presentation compiler.
+2026.06.05 18:11:00 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 18:11:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:00 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:01 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:02 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:03 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:08 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:10 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:11 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:11 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:11 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:13 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:14 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:17 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:18 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolPanel.java]
+2026.06.05 18:11:18 INFO  empty definition using pc, found symbol in pc: _empty_/GameSnapshot# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-11-18-721.md")
+2026.06.05 18:11:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java. Using fallback presentation compiler.
+2026.06.05 18:11:18 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java
+2026.06.05 18:11:18 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java
+2026.06.05 18:11:18 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 6:11:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 522
+2026.06.05 18:11:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:19 INFO  empty definition using pc, found symbol in pc: _empty_/GameSnapshot# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-11-18-721.md")
+2026.06.05 18:11:19 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java. Using fallback presentation compiler.
+2026.06.05 18:11:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java. Using fallback presentation compiler.
+2026.06.05 18:11:20 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java. Using fallback presentation compiler.
+Jun 05, 2026 6:11:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 529
+2026.06.05 18:11:21 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameSnapshot.java. Using fallback presentation compiler.
+2026.06.05 18:11:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:28 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java
+2026.06.05 18:11:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+Jun 05, 2026 6:11:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 537
+2026.06.05 18:11:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:29 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:28 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:29 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:29 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/view/PooolPanel.java]
+2026.06.05 18:11:29 INFO  empty definition using pc, found symbol in pc: _empty_/GameState#snapshot# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-11-29-528.md")
+2026.06.05 18:11:29 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:29 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\view\PooolPanel.java. Using fallback presentation compiler.
+2026.06.05 18:11:31 INFO  empty definition using pc, found symbol in pc: _empty_/GameState#snapshot# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-11-29-528.md")
+Jun 05, 2026 6:11:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 548
+2026.06.05 18:11:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:32 WARN  no build target for: C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java
+2026.06.05 18:11:31 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+Jun 05, 2026 6:11:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 550
+2026.06.05 18:11:33 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:35 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:11:35 INFO  Created report: Optional[file:///C:/Users/rober/Desktop/magistrale/2_semestre/pcd/Assignment01/JavaMultithreadedProgramming/src/model/GameState.java]
+2026.06.05 18:11:35 INFO  empty definition using pc, found symbol in pc: java/util/List#add(). (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-06-05\r_empty-definition_18-11-36-040.md")
+2026.06.05 18:11:35 INFO  empty definition using pc, found symbol in pc: _empty_/GameSnapshot# (full report at: "C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\.metals\.reports\metals-full\2026-05-27\r_empty-definition_17-10-42-774.md")
+2026.06.05 18:11:36 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:12:13 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:38:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:38:43 INFO  no build target found for C:\Users\rober\Desktop\magistrale\2_semestre\pcd\Assignment01\JavaMultithreadedProgramming\src\model\GameState.java. Using fallback presentation compiler.
+2026.06.05 18:47:54 INFO  Shutting down server
+2026.06.05 18:47:54 INFO  Memory monitor stopped
+2026.06.05 18:47:54 INFO  shutting down Metals

@@ -13,7 +13,7 @@ import java.util.Random;
 public class BallFactory {
 
     private static final double CELL_SIZE = 15.0;
-    private static final int MAX_ATTEMPTS = 500;
+    private static final int MAX_ATTEMPTS = 1000;
 
     private final int width;
     private final int height;

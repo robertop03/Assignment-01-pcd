@@ -8,8 +8,7 @@ package sync;
  * si apre e tutti ripartono. Poi si resetta automaticamente per il
  * frame successivo.
  *
- * NOTA: non usa java.util.concurrent.CyclicBarrier — è un esercizio
- * di sincronizzazione con monitor Java puro.
+ * NOTA: non usa java.util.concurrent.CyclicBarrier
  */
 public class CyclicBarrier {
 
@@ -42,8 +41,13 @@ public class CyclicBarrier {
             notifyAll();
         } else {
             // Non ancora tutti → aspetta questa generazione
-            while (generation == arrivalGeneration) {
-                wait();
+            try{
+                while (generation == arrivalGeneration) {
+                    wait();
+                }
+            }catch(InterruptedException e){
+                waiting--;
+                throw e;
             }
         }
     }

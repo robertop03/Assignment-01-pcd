@@ -5,6 +5,7 @@ import physics.PhysicsScheduler;
 import physics.PhysicsTask;
 
 import java.util.List;
+import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.concurrent.locks.Condition;
 import java.util.concurrent.locks.ReentrantLock;
 
@@ -43,6 +44,10 @@ public class GameState {
     private final CollisionResolver collisionResolver;
     private final GameLogic gameLogic;
 
+    private final ConcurrentLinkedQueue<Vec2> pendingHumanImpulses = new ConcurrentLinkedQueue<>();
+
+    private final ConcurrentLinkedQueue<Vec2> pendingBotImpulses = new ConcurrentLinkedQueue<>();
+
     public GameState(int width, int height, int smallBallsNumber) {
         BallFactory factory = new BallFactory(width, height);
         this.balls = factory.createBalls(smallBallsNumber);
@@ -68,7 +73,7 @@ public class GameState {
         lock.lock();
         try {
             if (gameOver || currentTurn != Player.HUMAN || shotInProgress || !humanBall.isActive()) return;
-            humanBall.addVelocity(new Vec2(dx, dy));
+            pendingHumanImpulses.add(new Vec2(dx, dy));
             shotInProgress = true;
         } finally {
             lock.unlock();
@@ -79,7 +84,7 @@ public class GameState {
         lock.lock();
         try {
             if (gameOver || currentTurn != Player.BOT || shotInProgress || !botBall.isActive()) return;
-            botBall.addVelocity(new Vec2(dx, dy));
+            pendingBotImpulses.add(new Vec2(dx, dy));
             shotInProgress = true;
         } finally {
             lock.unlock();
@@ -135,6 +140,15 @@ public class GameState {
         // aggiorna stato di gioco e renderedBalls dentro il lock
         lock.lock();
         try {
+            Vec2 imp;
+
+            while ((imp = pendingHumanImpulses.poll()) != null) {
+                humanBall.addVelocity(imp);
+            }
+
+            while ((imp = pendingBotImpulses.poll()) != null) {
+                botBall.addVelocity(imp);
+            }
             updateGameLogicAfterPhysicsStep();
             renderedBalls = copyActiveBalls(balls); // aggiorna il buffer per la view
         } finally {
